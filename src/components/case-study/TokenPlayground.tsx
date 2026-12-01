@@ -48,7 +48,10 @@ export default function TokenPlayground({
           aria-label="Example interface styled by the tokens"
           role="img"
         >
-          <div className="grid gap-4 sm:grid-cols-[1.1fr_1fr]" aria-hidden="true">
+          <div
+            className="grid gap-4 sm:grid-cols-[1.1fr_1fr] lg:grid-cols-1 min-[1400px]:grid-cols-[1.1fr_1fr]"
+            aria-hidden="true"
+          >
             {/* KPI tile */}
             <div
               style={{
