@@ -1,7 +1,8 @@
 import { projectsData } from '@/constants/projects';
 
 type Project = (typeof projectsData)[number];
-type ProjectSlug = Project['slug'];
+// MidChains uses the visual story template (src/constants/caseStudyStories.ts).
+type ProjectSlug = Exclude<Project['slug'], 'midchains'>;
 
 export type CaseStudyMoment = {
   title: string;
@@ -578,74 +579,6 @@ export const caseStudies = {
     ],
     outcomeSummary:
       'MAGNETIQ brought the creator economy and Web3 closer together by making ownership-driven participation feel legible for everyday consumers rather than early crypto adopters.',
-  },
-  midchains: {
-    project: projectBySlug.midchains,
-    discipline: 'FinTech Product Design',
-    focus: 'Institutional Crypto',
-    title: 'MidChains: designing a regulated crypto product that felt credible.',
-    heroSummary:
-      'A multi-platform trading ecosystem for institutional and high-net-worth clients, built around trust, compliance, and operational clarity.',
-    snapshot: [
-      {
-        label: 'Role',
-        value: 'Lead Product Designer',
-        detail: 'Web, mobile, and admin experience',
-      },
-      {
-        label: 'Timeline',
-        value: '10 months',
-        detail: 'Full-cycle product development',
-      },
-      {
-        label: 'Team',
-        value: 'Cross-functional team',
-        detail: 'PM, engineers, compliance',
-      },
-      {
-        label: 'Platform',
-        value: 'Multi-platform ecosystem',
-        detail: 'iOS, Android, web, admin',
-      },
-    ],
-    challenge:
-      'Institutional clients needed a regulated, high-trust digital asset platform that could handle serious trading and compliance requirements without feeling clumsy or intimidating.',
-    approach:
-      'I treated the product as an ecosystem rather than a single interface: the trading surface, the mobile monitoring experience, and the operations tooling all needed to feel coherent, secure, and institution-ready.',
-    ownership: [
-      {
-        title: 'Defined the cross-platform system',
-        description:
-          'Aligned the experience across trading, mobile, and admin so the product suite felt like one credible institution instead of separate tools.',
-      },
-      {
-        title: 'Integrated compliance into the journey',
-        description:
-          'Helped make KYC and regulatory workflows clearer so required friction felt more manageable and less arbitrary.',
-      },
-      {
-        title: 'Shaped institutional trading flows',
-        description:
-          'Supported high-value use cases such as RFQ and OTC style interactions that demanded more trust than standard retail crypto products.',
-      },
-    ],
-    visualTitle: 'Trading terminal, mobile monitoring, and compliance operations.',
-    visualCaption:
-      'This work was about creating a product that felt as credible as a regulated financial service while still moving at the speed expected from modern trading tools.',
-    visualMoments: [
-      {
-        title: 'Compliance workflow',
-        description:
-          'The onboarding and review experience was tuned to support regulatory rigor without overwhelming users at the wrong moment.',
-      },
-      {
-        title: 'Institutional desk',
-        description:
-          'Large trade flows were framed around confidence, clarity, and reduced operational ambiguity.',
-      },
-    ],
-    outcomeSummary:
-      'MidChains pushed the product from a set of ambitious ideas toward a more institution-ready ecosystem, with clearer trust signals, more usable compliance flows, and better support for serious trading behavior.',
   },
   fyt: {
     project: projectBySlug.fyt,

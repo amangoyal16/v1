@@ -25,6 +25,64 @@
   will-change: transform;
 }
 
+/* Case study template (src/components/case-study) */
+@keyframes cs-drift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.cs-drift {
+  animation: cs-drift var(--cs-drift-duration, 90s) linear infinite;
+  will-change: transform;
+}
+
+.cs-drift[data-direction='reverse'] {
+  animation-direction: reverse;
+}
+
+.cs-wall:hover .cs-drift,
+.cs-wall:focus-within .cs-drift,
+.cs-wall[data-paused='true'] .cs-drift {
+  animation-play-state: paused;
+}
+
+/* Always-visible thin horizontal scrollbar for the stacked cells demo. */
+.cs-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #b9b5b3 transparent;
+}
+
+.cs-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.cs-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.cs-scroll::-webkit-scrollbar-thumb {
+  background: #c9c5c3;
+  border-radius: 999px;
+  border: 2px solid #ffffff;
+}
+
+.cs-focus:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 2px #ffffff,
+    0 0 0 4px #111311;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cs-drift {
+    animation: none;
+  }
+}
+
 @layer components {
   .container {
     @apply max-w-2xl mx-auto px-4 md:px-0;

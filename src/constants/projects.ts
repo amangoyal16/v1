@@ -148,16 +148,16 @@ export const projectsData = [
     name: 'MidChains',
     description:
       'Designing a fully regulated ecosystem (Web, Mobile, Admin) for high-net-worth individuals and institutions to trade digital assets securely.',
-    image: '/projects/midchains-hero.png', // Placeholder
+    image: '/projects/midchains/otc-portfolio-light.webp',
     slug: 'midchains',
     category: 'FinTech / Crypto',
-    year: '2022 - 2023',
+    year: '2025 to present',
     status: 'Live',
     technologies: ['iOS', 'Android', 'Web', 'React Native'],
     highlights: [
-      'Launched 3 Platforms (Web, Mobile, Admin)',
-      '50% Reduction in KYC Processing Time',
-      'Fully Compliant VARA UX',
+      'Admin, client and mobile on one design system',
+      'Light and dark from one token set',
+      'Component library in Figma and React',
     ],
     isVisible: true,
   },

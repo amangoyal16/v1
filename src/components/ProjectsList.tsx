@@ -21,6 +21,7 @@ const availableProjectImages = new Set([
   '/projects/MUV-desktop.png',
   '/projects/Shiseido.png',
   '/projects/hive.png',
+  '/projects/midchains/otc-portfolio-light.webp',
 ]);
 
 const listedProjects = projectsData.filter((project) => project.isVisible);

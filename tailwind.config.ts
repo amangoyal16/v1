@@ -36,8 +36,25 @@ const config = {
           'Noto Sans',
           'sans-serif',
         ],
+        mono: [
+          'var(--font-geist-mono)',
+          'ui-monospace',
+          'SFMono-Regular',
+          'Menlo',
+          'Consolas',
+          'monospace',
+        ],
       },
       colors: {
+        // Case study template palette (src/components/case-study)
+        cs: {
+          ink: '#111311',
+          muted: '#5C5C57',
+          stone: '#F1F1EE',
+          forest: '#0F1A14',
+          mint: '#E9F2EC',
+          line: '#E4E4DF',
+        },
         border: 'hsl(var(--border))',
         input: 'hsl(var(--input))',
         ring: 'hsl(var(--ring))',

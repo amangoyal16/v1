@@ -58,3 +58,5 @@ tasks.json
 tasks/ 
 
 .tmp-skill-install
+# Raw MidChains exports (never publish)
+/public/projects/midchains/raw/

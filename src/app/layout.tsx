@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
+import { Geist_Mono, Inter } from 'next/font/google';
 import './globals.css';
 import Navbar from '@/components/Navbar';
 import PageTransition from '@/components/PageTransition';
@@ -9,6 +9,12 @@ import { Toaster } from '@/components/ui/sonner';
 const inter = Inter({
   subsets: ['latin'],
   variable: '--font-inter',
+  display: 'swap',
+});
+
+const geistMono = Geist_Mono({
+  subsets: ['latin'],
+  variable: '--font-geist-mono',
   display: 'swap',
 });
 
@@ -121,7 +127,7 @@ export default function RootLayout({
         <meta name="revisit-after" content="7 days" />
       </head>
       <body
-        className={`${inter.variable} font-sans antialiased bg-white text-gray-900`}
+        className={`${inter.variable} ${geistMono.variable} font-sans antialiased bg-white text-gray-900`}
       >
         <PageTransition>
           <Navbar />

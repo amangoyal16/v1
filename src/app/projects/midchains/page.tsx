@@ -1,8 +1,8 @@
 'use client';
 
-import CaseStudyPage from '@/components/CaseStudyPage';
-import { caseStudies } from '@/constants/caseStudies';
+import CaseStudyStory from '@/components/case-study/CaseStudyStory';
+import { midchainsStory } from '@/constants/caseStudyStories';
 
 export default function MidChainsProjectPage() {
-  return <CaseStudyPage study={caseStudies.midchains} />;
+  return <CaseStudyStory story={midchainsStory} />;
 }
